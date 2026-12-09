@@ -1,0 +1,9 @@
+{
+  "name": "Series + parallel network (12V)",
+  "components": [
+    { "type": "voltage_source", "name": "V1", "nodes": ["1", "0"], "value": 12 },
+    { "type": "resistor", "name": "R1", "nodes": ["1", "2"], "value": 100 },
+    { "type": "resistor", "name": "R2", "nodes": ["2", "0"], "value": 220 },
+    { "type": "resistor", "name": "R3", "nodes": ["2", "0"], "value": 330 }
+  ]
+}

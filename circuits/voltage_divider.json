@@ -1,0 +1,8 @@
+{
+  "name": "Voltage divider (9V, 1k + 2k)",
+  "components": [
+    { "type": "voltage_source", "name": "V1", "nodes": ["1", "0"], "value": 9 },
+    { "type": "resistor", "name": "R1", "nodes": ["1", "2"], "value": 1000 },
+    { "type": "resistor", "name": "R2", "nodes": ["2", "0"], "value": 2000 }
+  ]
+}
